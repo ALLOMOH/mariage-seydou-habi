@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Seydou &amp; Habi, vous êtes invités</title>
+  <meta name="description" content="Entourés de leurs familles, Seydou et Habi ont le plaisir de vous convier le dimanche 10 janvier 2027 à la Maison Blanche de Koumassi. Ouvrez l'enveloppe pour découvrir votre invitation.">
+  <meta name="theme-color" content="#fdf3df">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Seydou & Habi, vous êtes invités">
+  <meta property="og:description" content="Deux cœurs, une destinée, une vie à partager. Ouvrez l'enveloppe pour découvrir votre invitation.">
+  <meta property="og:image" content="https://allomoh.github.io/mariage-seydou-habi/assets/img/og.jpg?v=2">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Norican&family=Crimson+Pro:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=3">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="or" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#fff0a8"/><stop offset=".3" stop-color="#e9b428"/><stop offset=".55" stop-color="#a86a08"/><stop offset=".78" stop-color="#f6d35a"/><stop offset="1" stop-color="#b87a10"/>
+      </linearGradient>
+      <radialGradient id="cire" cx=".36" cy=".3" r=".8">
+        <stop offset="0" stop-color="#fff3b8"/><stop offset=".35" stop-color="#ecb92f"/><stop offset=".75" stop-color="#c0830f"/><stop offset="1" stop-color="#8a5606"/>
+      </radialGradient>
+      <linearGradient id="rabatRouge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c20a17"/><stop offset=".55" stop-color="#b00712"/><stop offset="1" stop-color="#d21522"/></linearGradient>
+      <linearGradient id="coteG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a50611"/><stop offset="1" stop-color="#7e040c"/></linearGradient>
+      <linearGradient id="coteD" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#a50611"/><stop offset="1" stop-color="#7e040c"/></linearGradient>
+      <linearGradient id="bas" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c00a17"/><stop offset="1" stop-color="#8f050f"/></linearGradient>
+      <!-- motif satiné : petits cœurs et feuilles ton sur ton -->
+      <pattern id="damas" width="64" height="64" patternUnits="userSpaceOnUse">
+        <g fill="#ff5a5a" opacity=".13"><path d="M16 23s-7-4.300-7-9c0-5 6-5.500 7-1.500 1-4 7-3.500 7 1.500 0 4.700-7 9-7 9z"/><path d="M48 55s-7-4.300-7-9c0-5 6-5.500 7-1.500 1-4 7-3.500 7 1.500 0 4.700-7 9-7 9z"/><path d="M48 6q7 8 0 18q-7-10 0-18zM16 38q7 8 0 18q-7-10 0-18z"/></g>
+      </pattern>
+    </defs>
+  </svg>
+
+  <div class="nuit" id="nuit" aria-hidden="true"></div>
+  <canvas id="ciel" aria-hidden="true"></canvas>
+
+  <canvas id="etincelles" aria-hidden="true"></canvas>
+
+  <main class="scene">
+    <div class="accueil" id="accueil">
+      <button class="env" id="env" type="button" aria-label="Ouvrir l'invitation de Seydou et Habi">
+        <span class="env__ombre"></span>
+        <svg class="env__dos" viewBox="0 0 1000 690" aria-hidden="true">
+          <rect width="1000" height="690" rx="14" fill="#5d0309"/><rect width="1000" height="690" rx="14" fill="url(#damas)"/>
+        </svg>
+        <span class="env__mini" id="mini"></span>
+        <svg class="env__poche" viewBox="0 0 1000 690" aria-hidden="true">
+          <path d="M0 14 L470 372 L0 690Z" fill="url(#coteG)"/><path d="M1000 14 L530 372 L1000 690Z" fill="url(#coteD)"/>
+          <path d="M0 12 L470 372 M1000 12 L530 372" stroke="url(#or)" stroke-width="5" fill="none"/>
+          <path d="M6 690 L452 346 Q500 312 548 346 L994 690Z" fill="url(#bas)"/><path d="M6 690 L452 346 Q500 312 548 346 L994 690Z" fill="url(#damas)"/>
+          <path d="M4 688 L452 346 Q500 312 548 346 L996 688" stroke="url(#or)" stroke-width="6" fill="none"/>
+          <path d="M3 14 V676 Q3 687 14 687 H986 Q997 687 997 676 V14" stroke="url(#or)" stroke-width="6" fill="none"/>
+        </svg>
+        <span class="env__rabat" id="rabat">
+          <svg class="recto" viewBox="0 0 1000 440" aria-hidden="true">
+            <path d="M14 0 H986 Q1000 0 992 12 L552 398 Q500 440 448 398 L8 12 Q0 0 14 0Z" fill="url(#rabatRouge)"/><path d="M14 0 H986 Q1000 0 992 12 L552 398 Q500 440 448 398 L8 12 Q0 0 14 0Z" fill="url(#damas)"/>
+            <path d="M14 4 H986 Q996 4 988 14 L550 394 Q500 434 450 394 L12 14 Q4 4 14 4Z" fill="none" stroke="url(#or)" stroke-width="8"/>
+            <path d="M62 30 H938 L536 378 Q500 406 464 378Z" fill="none" stroke="url(#or)" stroke-width="2" opacity=".8"/>
+          </svg>
+          <svg class="verso" viewBox="0 0 1000 440" aria-hidden="true">
+            <path d="M14 4 H986 Q996 4 988 14 L550 394 Q500 434 450 394 L12 14 Q4 4 14 4Z" fill="#8d0610" stroke="url(#or)" stroke-width="10"/><path d="M70 30 H930 L536 374 Q500 402 464 374Z" fill="url(#damas)"/>
+          </svg>
+        </span>
+        <span class="env__cachet" id="cachet">
+          <svg viewBox="0 0 200 200" aria-hidden="true">
+            <path d="M100 6c17-3 27 8 41 13s28 4 36 18 4 27 10 41 13 25 7 40-18 20-26 33-13 27-29 32-27-3-42-1-28 10-42 3-18-20-30-30-25-18-26-34 9-26 11-41 0-30 12-41 27-9 40-16 22-15 38-17z" fill="url(#cire)"/>
+            <circle cx="100" cy="100" r="66" fill="none" stroke="#8a5606" stroke-width="3" opacity=".7"/><circle cx="100" cy="101.5" r="66" fill="none" stroke="#fff2b0" stroke-width="1.5" opacity=".8"/>
+            <path d="M100 152C62 128 48 108 48 86c0-30 40-36 52-9 12-27 52-21 52 9 0 22-14 42-52 66z" fill="#b5060f"/><path d="M62 82c1-14 16-20 27-10" stroke="#ff8a8a" stroke-width="4" stroke-linecap="round" fill="none" opacity=".7"/>
+            <text x="100" y="113" text-anchor="middle">S &amp; H</text>
+          </svg>
+        </span>
+        <img class="deco fleurs fleurs--g" src="assets/img/bouquet.webp" alt="" width="887" height="1030">
+        <img class="deco fleurs fleurs--d" src="assets/img/bouquet.webp" alt="" width="887" height="1030">
+        <span class="deco bagues bagues--hg"><img src="assets/img/bague.webp" alt="" width="540" height="735"></span>
+        <span class="deco bagues bagues--bd"><img class="derriere" src="assets/img/bague.webp" alt="" width="540" height="735"><img src="assets/img/bague.webp" alt="" width="540" height="735"></span>
+      </button>
+      <p class="invite" id="invite" aria-hidden="true">Touchez le cœur pour ouvrir</p>
+    </div>
+
+    <article class="carte" id="carte" aria-hidden="true">
+      <div class="carte__dos" aria-hidden="true"><span>S <i>&amp;</i> H</span></div>
+      <div class="carte__face">
+        <div class="drape drape--g" aria-hidden="true"><img src="assets/img/drape.webp" alt=""></div>
+        <div class="drape drape--d" aria-hidden="true"><img src="assets/img/drape.webp" alt=""></div>
+        <img class="noeud" src="assets/img/noeud.webp" alt="">
+        <img class="alliances alliances--g" src="assets/img/alliances-gauche.webp" alt="">
+        <img class="alliances alliances--d" src="assets/img/alliances-droite.webp" alt="">
+
+        <!-- Les textes de l'affiche. Chaque « ln » s'écrit l'une après l'autre. -->
+        <div class="texte">
+          <p class="devise"><span class="ln">Deux cœurs, </span><span class="ln">une destinée, </span><span class="ln">une vie à partager</span></p>
+          <img class="orn orn--coeur" src="assets/img/ornement-coeur.webp" alt="">
+          <h1 class="noms"><span class="nom ln">Seydou</span> <span class="et">&amp;</span> <span class="nom ln">Habi</span></h1>
+          <p class="message">
+            <span class="rang"><span class="ln">Entourés de leurs familles, </span><span class="ln">ils ont le plaisir de vous convier </span></span>
+            <span class="rang"><span class="ln">à partager la joie </span><span class="ln">de cette journée exceptionnelle</span></span>
+          </p>
+          <div class="date">
+            <img class="orn orn--haut" src="assets/img/ornement-haut.webp" alt="">
+            <!-- DATE : c'est la seule ligne à modifier si elle change -->
+            <p><span class="ln">Le dimanche</span> <strong class="jour">10</strong> <span class="ln">janvier 2027</span></p>
+            <img class="orn orn--bas" src="assets/img/ornement-bas.webp" alt="">
+          </div>
+          <div class="bas">
+            <p class="lieu"><span class="ln">À la Maison Blanche </span><span class="ln">de Koumassi</span></p>
+            <p class="fin"><span class="ln">Nous serions ravis de vous compter </span><span class="ln">parmi nous en ce jour spécial</span></p>
+            <!-- Numéros à appeler : changer à la fois le lien (tel:) et le texte affiché -->
+            <p class="contacts"><a class="ln" href="tel:+2250759234719" aria-label="Appeler le +225 07 59 23 47 19">+225 07 59 23 47 19</a><span class="barre-num" aria-hidden="true"> / </span><a class="ln" href="tel:+2250701956937" aria-label="Appeler le +225 07 01 95 69 37">+225 07 01 95 69 37</a></p>
+          </div>
+          <img class="orn orn--fin" src="assets/img/ornement-fin.webp" alt="">
+        </div>
+        <span class="reflet" aria-hidden="true"></span>
+      </div>
+    </article>
+  </main>
+
+  <div class="outils">
+    <button id="revoir" type="button" aria-label="Revoir l'ouverture de l'enveloppe" title="Revoir l'ouverture" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12a7.5 7.5 0 1 0 2.4-5.5M4.5 4v4h4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <button id="son" type="button" aria-pressed="false" aria-label="Écouter la musique" title="Écouter la musique">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="2.6" fill="currentColor"/><circle cx="17.5" cy="16" r="2.6" fill="currentColor"/><path class="barre" d="M3.5 3.5l17 17" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+
+  <audio id="musique" src="assets/audio/kora-seydou-habi.mp3" loop preload="auto"></audio>
+  <script src="js/main.js?v=3" defer></script>
+</body>
+</html>
