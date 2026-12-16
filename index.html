@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Seydou &amp; Habi, vous êtes invités</title>
-  <meta name="description" content="Entourés de leurs familles, Seydou et Habi ont le plaisir de vous convier le dimanche 10 janvier 2027 à la Maison Blanche de Koumassi. Ouvrez l'enveloppe pour découvrir votre invitation.">
+  <meta name="description" content="Entourés de leurs familles, Seydou et Habi ont le plaisir de vous convier le dimanche 10 janvier 2027 à 12h, à la Maison Blanche de Koumassi. Ouvrez l'enveloppe pour découvrir votre invitation.">
   <meta name="theme-color" content="#fdf3df">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Seydou & Habi, vous êtes invités">
@@ -16,8 +16,8 @@
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Norican&family=Crimson+Pro:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=3">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Norican&family=Crimson+Pro:wght@600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=4">
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -88,34 +88,49 @@
     <article class="carte" id="carte" aria-hidden="true">
       <div class="carte__dos" aria-hidden="true"><span>S <i>&amp;</i> H</span></div>
       <div class="carte__face">
-        <div class="drape drape--g" aria-hidden="true"><img src="assets/img/drape.webp" alt=""></div>
-        <div class="drape drape--d" aria-hidden="true"><img src="assets/img/drape.webp" alt=""></div>
-        <img class="noeud" src="assets/img/noeud.webp" alt="">
-        <img class="alliances alliances--g" src="assets/img/alliances-gauche.webp" alt="">
-        <img class="alliances alliances--d" src="assets/img/alliances-droite.webp" alt="">
+        <div class="drape drape--g" aria-hidden="true"><img src="assets/img/drape.webp?v=4" alt=""></div>
+        <div class="drape drape--d" aria-hidden="true"><img src="assets/img/drape.webp?v=4" alt=""></div>
+        <img class="feuillage" src="assets/img/feuillage.webp" alt="">
+        <img class="alliances alliances--g" src="assets/img/alliances-gauche.webp?v=4" alt="">
+        <img class="alliances alliances--d" src="assets/img/alliances-droite.webp?v=4" alt="">
 
         <!-- Les textes de l'affiche. Chaque « ln » s'écrit l'une après l'autre. -->
         <div class="texte">
           <p class="devise"><span class="ln">Deux cœurs, </span><span class="ln">une destinée, </span><span class="ln">une vie à partager</span></p>
-          <img class="orn orn--coeur" src="assets/img/ornement-coeur.webp" alt="">
+          <img class="orn orn--coeur" src="assets/img/ornement-coeur.webp?v=4" alt="">
           <h1 class="noms"><span class="nom ln">Seydou</span> <span class="et">&amp;</span> <span class="nom ln">Habi</span></h1>
           <p class="message">
             <span class="rang"><span class="ln">Entourés de leurs familles, </span><span class="ln">ils ont le plaisir de vous convier </span></span>
             <span class="rang"><span class="ln">à partager la joie </span><span class="ln">de cette journée exceptionnelle</span></span>
           </p>
           <div class="date">
-            <img class="orn orn--haut" src="assets/img/ornement-haut.webp" alt="">
-            <!-- DATE : c'est la seule ligne à modifier si elle change -->
-            <p><span class="ln">Le dimanche</span> <strong class="jour">10</strong> <span class="ln">janvier 2027</span></p>
-            <img class="orn orn--bas" src="assets/img/ornement-bas.webp" alt="">
+            <!-- DATE ET HEURE : ce sont les seules lignes à modifier si elles changent -->
+            <p><span class="ln">Le dimanche</span> <strong class="jour">10</strong>
+              <span class="quand"><span class="mois ln">janvier 2027</span> <strong class="heure ln lueur">12H</strong>
+                <svg class="horloge" viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="currentColor">
+                  <circle class="cadran" cx="50" cy="50" r="45.5" pathLength="1" stroke-width="7"/>
+                  <circle cx="50" cy="50" r="36.5" pathLength="120" stroke-width="5" stroke-dasharray="1 9" stroke-dashoffset=".5"/>
+                  <path class="aiguille aiguille--h" d="M50 50V29" stroke-width="7" stroke-linecap="round"/>
+                  <path class="aiguille aiguille--m" d="M50 50V19" stroke-width="3.5" stroke-linecap="round"/>
+                  <circle cx="50" cy="50" r="5" fill="currentColor" stroke="none"/>
+                </svg>
+              </span></p>
+            <img class="orn orn--date" src="assets/img/ornement-date.webp" alt="">
           </div>
           <div class="bas">
-            <p class="lieu"><span class="ln">À la Maison Blanche </span><span class="ln">de Koumassi</span></p>
-            <p class="fin"><span class="ln">Nous serions ravis de vous compter </span><span class="ln">parmi nous en ce jour spécial</span></p>
+            <p class="lieu">
+              <svg class="repere" viewBox="0 0 60 80" aria-hidden="true">
+                <path class="repere__socle" d="M19 63C9 64.5 3 67 3 70.5 3 75 15 78 30 78s27-3 27-7.5c0-3.5-6-6-16-7.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+                <path class="repere__epingle" d="M30 71C17 52 6 41 6 26a24 24 0 0 1 48 0c0 15-11 26-24 45zM30 36a10 10 0 1 0 0-20 10 10 0 0 0 0 20z" fill="currentColor" fill-rule="evenodd"/>
+              </svg>
+              <span><span class="ln">À la Maison Blanche </span><span class="ln">de Koumassi</span></span>
+            </p>
+            <img class="orn orn--lieu" src="assets/img/ornement-lieu.webp" alt="">
+            <p class="fin"><span class="ln">Nous serions ravis de vous compter </span><span class="ln">parmi nous en ce jour exceptionnel</span></p>
             <!-- Numéros à appeler : changer à la fois le lien (tel:) et le texte affiché -->
-            <p class="contacts"><a class="ln" href="tel:+2250172453295" aria-label="Appeler le +225 01 72 45 32 95">+225 01 72 45 32 95</a><span class="barre-num" aria-hidden="true"> / </span><a class="ln" href="tel:+2250759234719" aria-label="Appeler le +225 07 59 23 47 19">+225 07 59 23 47 19</a></p>
+            <p class="contacts"><a class="ln lueur" href="tel:+2250172453295" aria-label="Appeler le +225 01 72 45 32 95">+225 01 72 45 32 95</a><span class="barre-num" aria-hidden="true"> / </span><a class="ln lueur" href="tel:+2250759234719" aria-label="Appeler le +225 07 59 23 47 19">+225 07 59 23 47 19</a></p>
           </div>
-          <img class="orn orn--fin" src="assets/img/ornement-fin.webp" alt="">
+          <img class="orn orn--fin" src="assets/img/ornement-fin.webp?v=4" alt="">
         </div>
         <span class="reflet" aria-hidden="true"></span>
       </div>
@@ -132,6 +147,6 @@
   </div>
 
   <audio id="musique" src="assets/audio/kora-seydou-habi.mp3" loop preload="auto"></audio>
-  <script src="js/main.js?v=3" defer></script>
+  <script src="js/main.js?v=4" defer></script>
 </body>
 </html>

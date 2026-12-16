@@ -2,7 +2,8 @@
 
 Invitation en ligne inspirée de l'affiche : une enveloppe rouge fleurie (roses et bagues) s'ouvre,
 la carte en sort, fait un tour complet sur elle-même, puis les textes de l'affiche s'écrivent
-ligne après ligne, en musique.
+ligne après ligne, en musique. Des pétales et des petits cœurs rouges suivent la souris ou le doigt,
+et chaque clic fait éclater des paillettes.
 
 Site statique : HTML, CSS et JavaScript, sans dépendance ni étape de construction.
 
@@ -16,11 +17,12 @@ Puis ouvrir http://localhost:5526
 
 ## Modifier le contenu
 
-- Textes et date : `index.html` (la date est sous le commentaire « DATE », les téléphones sous « Numéros à appeler »)
+- Textes et date : `index.html` (la date et l'heure sont sous le commentaire « DATE ET HEURE », les téléphones sous « Numéros à appeler »)
 - Couleurs et tailles : `css/style.css`
 - Rythme de l'ouverture : objet `T` dans `js/main.js`, en millisecondes
 - Rotation de la carte : fonction `trajetCarte` dans `js/main.js`
-- Affiche d'origine : `assets/originaux/affiche.jpg`
+- Pétales, cœurs et paillettes : fonctions `trainee` et `explosion` dans `js/main.js`
+- Affiche actuelle (avec l'heure) : `assets/originaux/affiche-12h.jpg` ; la première : `assets/originaux/affiche.jpg`
 - Après une modification du CSS ou du JS, augmenter le numéro `?v=` dans `index.html`.
 
 ## Musique de fond
